@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ToolBrief — AI Tools Directory</title>
+<style>
+  :root { --bg:#0b0f14; --card:#121923; --line:#212c3b; --text:#f2f6fb; --muted:#97a6ba; --accent:#c8ff2e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:760px; margin:0 auto; padding:24px 16px 56px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:20px; }
+  .brand { font-size:22px; font-weight:800; letter-spacing:-0.02em; }
+  .brand span { color:var(--accent); }
+  .sub { color:var(--muted); margin:4px 0 0; font-size:14px; }
+  input.search { width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--text); font-size:15px; margin-bottom:20px; }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin:24px 0 12px; }
+  .pgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  .pcard { display:block; padding:14px; border-radius:14px; border:1px solid var(--line); background:var(--card); color:var(--text); text-decoration:none; }
+  .pcard:hover { border-color:var(--accent); }
+  .phead { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .pnote { color:var(--muted); font-size:13px; margin-top:6px; }
+  .pcats { color:#7c8ca3; font-size:12px; margin-top:6px; }
+  .tlist { display:grid; gap:12px; }
+  .tcard { padding:16px; border-radius:14px; border:1px solid var(--line); background:var(--card); }
+  .tmeta { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px; }
+  .cat { font-size:12px; color:var(--accent); font-weight:600; }
+  .badge { font-size:11px; padding:2px 8px; border-radius:999px; background:#1c2635; color:var(--muted); }
+  .badge.partner { background:rgba(200,255,46,.14); color:var(--accent); }
+  .badge.code { background:#0f1a12; color:#b9d97a; font-family:ui-monospace,monospace; margin-right:6px; }
+  .tcard h3 { margin:0 0 6px; font-size:18px; }
+  .tcard p { margin:0 0 12px; color:var(--muted); font-size:14px; }
+  .tactions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  .cta { display:inline-block; padding:9px 14px; border-radius:10px; background:var(--accent); color:#0b0f14; font-weight:700; text-decoration:none; font-size:14px; }
+  .mini { color:var(--muted); font-size:13px; text-decoration:none; }
+  .mini:hover { color:var(--text); text-decoration:underline; }
+  .disclosure { color:#7c8ca3; font-size:12px; margin-top:10px; }
+  .empty { color:var(--muted); }
+  .nl { padding:18px; border-radius:16px; border:1px solid rgba(200,255,46,.35); background:linear-gradient(135deg,#131d2b,#111822); margin-bottom:20px; }
+  .nl h3 { margin:0 0 4px; font-size:17px; }
+  .nl p { margin:0 0 12px; color:var(--muted); font-size:13px; }
+  .nl-row { display:flex; gap:8px; flex-wrap:wrap; }
+  .nl-row input { flex:1 1 220px; padding:10px 12px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--text); font-size:14px; }
+  .nl-row button { padding:10px 16px; border-radius:10px; border:0; background:var(--accent); color:#0b0f14; font-weight:700; cursor:pointer; font-size:14px; }
+  .nl-msg { margin-top:8px; font-size:13px; color:var(--accent); min-height:18px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brand">Tool<span>Brief</span></div>
+        <p class="sub">Every AI tool featured in our YouTube Shorts — direct clickable links.</p>
+      </div>
+    </header>
+    
+    <input class="search" id="q" type="search" placeholder="Search tools or categories..." oninput="filterTools()">
+    
+    <section class="section">
+      <h2>Latest Featured Tools (12)</h2>
+      <div class="tlist" id="tlist">
+            <article class="tcard" data-search="kads turn your ai into a top 1% performance marketer sales &amp; marketing qvhuytyr3rw">
+              <div class="tmeta"><span class="cat">Sales &amp; marketing</span><span><span class="badge code">EP QvhUYTyR</span><span class="badge">Product Hunt</span></span></div>
+              <h3>KADS</h3>
+              <p>Turn your AI into a top 1% performance marketer</p>
+              <div class="tactions">
+                <a class="cta" href="https://kads.ai/" target="_blank" rel="noopener">Open KADS →</a>
+                <a class="mini" href="https://www.youtube.com/shorts/QvhUYTyR3Rw" target="_blank" rel="noopener">Watch Short</a>
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="agentcall your ai agents join meetings and speak 90+ languages operations &amp; workflow qvhuytyr3rw">
+              <div class="tmeta"><span class="cat">Operations &amp; workflow</span><span><span class="badge code">EP QvhUYTyR</span><span class="badge">Product Hunt</span></span></div>
+              <h3>Agentcall</h3>
+              <p>Your AI agents join meetings and speak 90+ languages</p>
+              <div class="tactions">
+                <a class="cta" href="https://agentcall.dev/" target="_blank" rel="noopener">Open Agentcall →</a>
+                <a class="mini" href="https://www.youtube.com/shorts/QvhUYTyR3Rw" target="_blank" rel="noopener">Watch Short</a>
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="wandeo your end-to-end ai director for product videos sales &amp; marketing qvhuytyr3rw">
+              <div class="tmeta"><span class="cat">Sales &amp; marketing</span><span><span class="badge code">EP QvhUYTyR</span><span class="badge">Product Hunt</span></span></div>
+              <h3>Wandeo</h3>
+              <p>Your end-to-end AI director for product videos</p>
+              <div class="tactions">
+                <a class="cta" href="https://wandeo.ai/" target="_blank" rel="noopener">Open Wandeo →</a>
+                <a class="mini" href="https://www.youtube.com/shorts/QvhUYTyR3Rw" target="_blank" rel="noopener">Watch Short</a>
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="cekura benchmarking emotional intelligence in voice ai operations &amp; workflow ch-bcf1d">
+              <div class="tmeta"><span class="cat">Operations &amp; workflow</span><span><span class="badge code">EP ch-bcf1d</span><span class="badge">Hacker News</span></span></div>
+              <h3>Cekura</h3>
+              <p>Benchmarking emotional intelligence in voice AI</p>
+              <div class="tactions">
+                <a class="cta" href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener">Open Cekura →</a>
+                
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="tinysearch web search api built for agents data &amp; research ch-bcf1d">
+              <div class="tmeta"><span class="cat">Data &amp; research</span><span><span class="badge code">EP ch-bcf1d</span><span class="badge">Product Hunt</span></span></div>
+              <h3>TinySearch</h3>
+              <p>Web search API built for agents</p>
+              <div class="tactions">
+                <a class="cta" href="https://www.tinyfish.ai/search" target="_blank" rel="noopener">Open TinySearch →</a>
+                
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="radiq radiq spots the work you repeat and builds the automation operations &amp; workflow ch-bcf1d">
+              <div class="tmeta"><span class="cat">Operations &amp; workflow</span><span><span class="badge code">EP ch-bcf1d</span><span class="badge">Product Hunt</span></span></div>
+              <h3>Radiq</h3>
+              <p>Radiq spots the work you repeat and builds the automation</p>
+              <div class="tactions">
+                <a class="cta" href="https://www.myradiq.com/" target="_blank" rel="noopener">Open Radiq →</a>
+                
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="frostbyte a lightweight linear alternative for you and claude code operations &amp; workflow -2-bddf3">
+              <div class="tmeta"><span class="cat">Operations &amp; workflow</span><span><span class="badge code">EP -2-bddf3</span><span class="badge">Hacker News</span></span></div>
+              <h3>Frostbyte</h3>
+              <p>A lightweight Linear alternative for you and Claude Code</p>
+              <div class="tactions">
+                <a class="cta" href="https://getfrostbyte.dev/" target="_blank" rel="noopener">Open Frostbyte →</a>
+                
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="gleap 2 ai agents that turn user support tickets into merged code customer support -2-bddf3">
+              <div class="tmeta"><span class="cat">Customer support</span><span><span class="badge code">EP -2-bddf3</span><span class="badge">Product Hunt</span></span></div>
+              <h3>Gleap 2</h3>
+              <p>AI agents that turn user support tickets into merged code</p>
+              <div class="tactions">
+                <a class="cta" href="https://www.gleap.ai/gleap-2" target="_blank" rel="noopener">Open Gleap 2 →</a>
+                
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="whiteboard (yc w26) code review for the 10k-line pr coding &amp; it -2-bddf3">
+              <div class="tmeta"><span class="cat">Coding &amp; IT</span><span><span class="badge code">EP -2-bddf3</span><span class="badge">Hacker News</span></span></div>
+              <h3>Whiteboard (YC W26)</h3>
+              <p>code review for the 10k-line PR</p>
+              <div class="tactions">
+                <a class="cta" href="https://whiteboard.build/" target="_blank" rel="noopener">Open Whiteboard (YC W26) →</a>
+                
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="vocci turn conversations into tasks for claude or codex operations &amp; workflow oepvwmf9fxa">
+              <div class="tmeta"><span class="cat">Operations &amp; workflow</span><span><span class="badge code">EP oePVwMF9</span><span class="badge">Product Hunt</span></span></div>
+              <h3>Vocci</h3>
+              <p>Turn conversations into tasks for Claude or Codex</p>
+              <div class="tactions">
+                <a class="cta" href="https://vocci.ai/" target="_blank" rel="noopener">Open Vocci →</a>
+                <a class="mini" href="https://www.youtube.com/shorts/oePVwMF9FxA" target="_blank" rel="noopener">Watch Short</a>
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="minimail a gmail client for multiple accounts and ai agents operations &amp; workflow oepvwmf9fxa">
+              <div class="tmeta"><span class="cat">Operations &amp; workflow</span><span><span class="badge code">EP oePVwMF9</span><span class="badge">Hacker News</span></span></div>
+              <h3>Minimail</h3>
+              <p>A Gmail client for multiple accounts and AI agents</p>
+              <div class="tactions">
+                <a class="cta" href="https://github.com/riseandignite/minimail" target="_blank" rel="noopener">Open Minimail →</a>
+                <a class="mini" href="https://www.youtube.com/shorts/oePVwMF9FxA" target="_blank" rel="noopener">Watch Short</a>
+              </div>
+            </article>
+            
+            <article class="tcard" data-search="clueso ai edit any video by chatting sales &amp; marketing oepvwmf9fxa">
+              <div class="tmeta"><span class="cat">Sales &amp; marketing</span><span><span class="badge code">EP oePVwMF9</span><span class="badge">Product Hunt</span></span></div>
+              <h3>Clueso AI</h3>
+              <p>Edit any video by chatting</p>
+              <div class="tactions">
+                <a class="cta" href="https://www.clueso.io/" target="_blank" rel="noopener">Open Clueso AI →</a>
+                <a class="mini" href="https://www.youtube.com/shorts/oePVwMF9FxA" target="_blank" rel="noopener">Watch Short</a>
+              </div>
+            </article>
+            </div>
+    </section>
+  </div>
+  <script>
+    function filterTools() {
+      const q = (document.getElementById('q').value || '').trim().toLowerCase();
+      document.querySelectorAll('.tcard').forEach(el => {
+        const hay = el.getAttribute('data-search') || '';
+        el.style.display = !q || hay.includes(q) ? '' : 'none';
+      });
+    }
+    async function subscribeEmail(ev) {
+      ev.preventDefault();
+      const input = document.getElementById('nl-email');
+      const msg = document.getElementById('nl-msg');
+      msg.textContent = 'Saving...';
+      try {
+        const res = await fetch('/api/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: input.value })
+        });
+        const data = await res.json();
+        msg.textContent = data.message || (data.ok ? 'Subscribed!' : 'Could not subscribe.');
+        if (data.ok) input.value = '';
+      } catch (e) {
+        msg.textContent = 'Network error. Please try again.';
+      }
+    }
+  </script>
+</body>
+</html>
