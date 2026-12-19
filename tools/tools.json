@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "Agentrail",
+      "tagline": "Analytics, Evals & Gateway for AI Agent Users",
+      "category": "Data & research",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/agentrail-2",
+      "website_url": "https://www.agentrail.co/",
+      "url": "https://www.agentrail.co/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "nt-05449",
+      "featured_at": "2026-12-19T08:10:56+00:00"
+    },
+    {
+      "name": "Swytchcode Agent Policies",
+      "tagline": "Control how AI agents access and execute APIs",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/swytchcode",
+      "website_url": "https://www.swytchcode.com/",
+      "url": "https://www.swytchcode.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "nt-05449",
+      "featured_at": "2026-12-19T08:10:56+00:00"
+    },
+    {
+      "name": "Helix GTM",
+      "tagline": "Each GTM task as an AI tool",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/helix-gtm",
+      "website_url": "https://gtmhelix.com/",
+      "url": "https://gtmhelix.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "nt-05449",
+      "featured_at": "2026-12-19T08:10:56+00:00"
+    },
+    {
       "name": "KADS",
       "tagline": "Turn your AI into a top 1% performance marketer",
       "category": "Sales & marketing",
