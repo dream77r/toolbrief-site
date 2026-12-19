@@ -1,6 +1,32 @@
 {
   "tools": [
     {
+      "name": "ML News",
+      "tagline": "Hacker News for machine learning related content",
+      "category": "Sales & marketing",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50962553",
+      "website_url": "https://mlnews.fyi/",
+      "url": "https://mlnews.fyi/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "er-90e30",
+      "featured_at": "2026-12-19T20:10:56+00:00"
+    },
+    {
+      "name": "ABBYY FineParser",
+      "tagline": "Self-hosted document parsing that cuts LLM tokens by 40%",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "website_url": "https://www.fineparser.ai/",
+      "url": "https://www.fineparser.ai/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "er-90e30",
+      "featured_at": "2026-12-19T20:10:56+00:00"
+    },
+    {
       "name": "Agentrail",
       "tagline": "Analytics, Evals & Gateway for AI Agent Users",
       "category": "Data & research",
@@ -9,8 +35,8 @@
       "website_url": "https://www.agentrail.co/",
       "url": "https://www.agentrail.co/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "nt-05449",
+      "video_url": "https://www.youtube.com/shorts/d0SiU-0L_nc",
+      "episode_code": "d0SiU-0L_nc",
       "featured_at": "2026-12-19T08:10:56+00:00"
     },
     {
@@ -22,8 +48,8 @@
       "website_url": "https://www.swytchcode.com/",
       "url": "https://www.swytchcode.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "nt-05449",
+      "video_url": "https://www.youtube.com/shorts/d0SiU-0L_nc",
+      "episode_code": "d0SiU-0L_nc",
       "featured_at": "2026-12-19T08:10:56+00:00"
     },
     {
@@ -35,8 +61,8 @@
       "website_url": "https://gtmhelix.com/",
       "url": "https://gtmhelix.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "nt-05449",
+      "video_url": "https://www.youtube.com/shorts/d0SiU-0L_nc",
+      "episode_code": "d0SiU-0L_nc",
       "featured_at": "2026-12-19T08:10:56+00:00"
     },
     {
