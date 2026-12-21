@@ -1,6 +1,110 @@
 {
   "tools": [
     {
+      "name": "Vocci",
+      "tagline": "Turn conversations into tasks for Claude or Codex",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/vocci",
+      "website_url": "https://vocci.ai/",
+      "url": "https://vocci.ai/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
+      "name": "Minimail",
+      "tagline": "A Gmail client for multiple accounts and AI agents",
+      "category": "Operations & workflow",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50807502",
+      "website_url": "https://github.com/riseandignite/minimail",
+      "url": "https://github.com/riseandignite/minimail",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
+      "name": "ML News",
+      "tagline": "Hacker News for machine learning related content",
+      "category": "Sales & marketing",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50962553",
+      "website_url": "https://mlnews.fyi/",
+      "url": "https://mlnews.fyi/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
+      "name": "Frostbyte",
+      "tagline": "A lightweight Linear alternative for you and Claude Code",
+      "category": "Operations & workflow",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50802246",
+      "website_url": "https://getfrostbyte.dev/",
+      "url": "https://getfrostbyte.dev/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
+      "name": "Cekura",
+      "tagline": "Benchmarking emotional intelligence in voice AI",
+      "category": "Operations & workflow",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50840628",
+      "website_url": "",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
+      "name": "Clueso AI",
+      "tagline": "Edit any video by chatting",
+      "category": "Sales & marketing",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/clueso",
+      "website_url": "https://www.clueso.io/",
+      "url": "https://www.clueso.io/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
+      "name": "Whiteboard (YC W26)",
+      "tagline": "code review for the 10k-line PR",
+      "category": "Coding & IT",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50941287",
+      "website_url": "https://whiteboard.build/",
+      "url": "https://whiteboard.build/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
+      "name": "Radiq",
+      "tagline": "Radiq spots the work you repeat and builds the automation",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/radiq",
+      "website_url": "https://www.myradiq.com/",
+      "url": "https://www.myradiq.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ci-700c3",
+      "featured_at": "2026-12-21T05:59:30+00:00"
+    },
+    {
       "name": "FeatureTape",
       "tagline": "Automate your products videos with prompts E2E!",
       "category": "Sales & marketing",
@@ -9,8 +113,8 @@
       "website_url": "https://featuretape.com/",
       "url": "https://featuretape.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ue-22ec0",
+      "video_url": "https://www.youtube.com/shorts/i4XY8RQoIaU",
+      "episode_code": "i4XY8RQoIaU",
       "featured_at": "2026-12-20T09:40:56+00:00"
     },
     {
@@ -22,22 +126,9 @@
       "website_url": "https://hue.run/",
       "url": "https://hue.run/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ue-22ec0",
+      "video_url": "https://www.youtube.com/shorts/i4XY8RQoIaU",
+      "episode_code": "i4XY8RQoIaU",
       "featured_at": "2026-12-20T09:40:56+00:00"
-    },
-    {
-      "name": "ML News",
-      "tagline": "Hacker News for machine learning related content",
-      "category": "Sales & marketing",
-      "source": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=50962553",
-      "website_url": "https://mlnews.fyi/",
-      "url": "https://mlnews.fyi/",
-      "is_partner": false,
-      "video_url": "https://www.youtube.com/shorts/5PrarVrunbU",
-      "episode_code": "5PrarVrunbU",
-      "featured_at": "2026-12-19T20:10:56+00:00"
     },
     {
       "name": "ABBYY FineParser",
@@ -131,19 +222,6 @@
       "featured_at": "2026-12-18T20:10:56+00:00"
     },
     {
-      "name": "Cekura",
-      "tagline": "Benchmarking emotional intelligence in voice AI",
-      "category": "Operations & workflow",
-      "source": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=50840628",
-      "website_url": "",
-      "url": "https://news.ycombinator.com/item?id=50840628",
-      "is_partner": false,
-      "video_url": "",
-      "episode_code": "ch-bcf1d",
-      "featured_at": "2026-12-18T16:34:33+00:00"
-    },
-    {
       "name": "TinySearch",
       "tagline": "Web search API built for agents",
       "category": "Data & research",
@@ -157,32 +235,6 @@
       "featured_at": "2026-12-18T16:34:33+00:00"
     },
     {
-      "name": "Radiq",
-      "tagline": "Radiq spots the work you repeat and builds the automation",
-      "category": "Operations & workflow",
-      "source": "Product Hunt",
-      "source_url": "https://www.producthunt.com/products/radiq",
-      "website_url": "https://www.myradiq.com/",
-      "url": "https://www.myradiq.com/",
-      "is_partner": false,
-      "video_url": "",
-      "episode_code": "ch-bcf1d",
-      "featured_at": "2026-12-18T16:34:33+00:00"
-    },
-    {
-      "name": "Frostbyte",
-      "tagline": "A lightweight Linear alternative for you and Claude Code",
-      "category": "Operations & workflow",
-      "source": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=50802246",
-      "website_url": "https://getfrostbyte.dev/",
-      "url": "https://getfrostbyte.dev/",
-      "is_partner": false,
-      "video_url": "",
-      "episode_code": "-2-bddf3",
-      "featured_at": "2026-12-18T04:34:33+00:00"
-    },
-    {
       "name": "Gleap 2",
       "tagline": "AI agents that turn user support tickets into merged code",
       "category": "Customer support",
@@ -194,58 +246,6 @@
       "video_url": "",
       "episode_code": "-2-bddf3",
       "featured_at": "2026-12-18T04:34:33+00:00"
-    },
-    {
-      "name": "Whiteboard (YC W26)",
-      "tagline": "code review for the 10k-line PR",
-      "category": "Coding & IT",
-      "source": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=50941287",
-      "website_url": "https://whiteboard.build/",
-      "url": "https://whiteboard.build/",
-      "is_partner": false,
-      "video_url": "",
-      "episode_code": "-2-bddf3",
-      "featured_at": "2026-12-18T04:34:33+00:00"
-    },
-    {
-      "name": "Vocci",
-      "tagline": "Turn conversations into tasks for Claude or Codex",
-      "category": "Operations & workflow",
-      "source": "Product Hunt",
-      "source_url": "https://www.producthunt.com/products/vocci",
-      "website_url": "https://vocci.ai/",
-      "url": "https://vocci.ai/",
-      "is_partner": false,
-      "video_url": "https://www.youtube.com/shorts/oePVwMF9FxA",
-      "episode_code": "oePVwMF9FxA",
-      "featured_at": "2026-12-17T16:34:33+00:00"
-    },
-    {
-      "name": "Minimail",
-      "tagline": "A Gmail client for multiple accounts and AI agents",
-      "category": "Operations & workflow",
-      "source": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=50807502",
-      "website_url": "https://github.com/riseandignite/minimail",
-      "url": "https://github.com/riseandignite/minimail",
-      "is_partner": false,
-      "video_url": "https://www.youtube.com/shorts/oePVwMF9FxA",
-      "episode_code": "oePVwMF9FxA",
-      "featured_at": "2026-12-17T16:34:33+00:00"
-    },
-    {
-      "name": "Clueso AI",
-      "tagline": "Edit any video by chatting",
-      "category": "Sales & marketing",
-      "source": "Product Hunt",
-      "source_url": "https://www.producthunt.com/products/clueso",
-      "website_url": "https://www.clueso.io/",
-      "url": "https://www.clueso.io/",
-      "is_partner": false,
-      "video_url": "https://www.youtube.com/shorts/oePVwMF9FxA",
-      "episode_code": "oePVwMF9FxA",
-      "featured_at": "2026-12-17T16:34:33+00:00"
     }
   ],
   "partners": []
