@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "Gemini Helium",
+      "tagline": "Faster AI for everyday tasks and parallel agents",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/google",
+      "website_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ep-58682",
+      "featured_at": "2026-12-21T18:01:45+00:00"
+    },
+    {
+      "name": "SEO MCP by Screpy",
+      "tagline": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+      "category": "Sales & marketing",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/screpy",
+      "website_url": "https://screpy.com/feature/seo-mcp/",
+      "url": "https://screpy.com/feature/seo-mcp/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ep-58682",
+      "featured_at": "2026-12-21T18:01:45+00:00"
+    },
+    {
+      "name": "OpenWaka",
+      "tagline": "An open-source AI employee for your whole team",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/openwaka",
+      "website_url": "https://openwaka.com/",
+      "url": "https://openwaka.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ep-58682",
+      "featured_at": "2026-12-21T18:01:45+00:00"
+    },
+    {
       "name": "Tarry",
       "tagline": "A personal assistant that runs the AI on your own PC",
       "category": "Operations & workflow",
@@ -9,8 +48,8 @@
       "website_url": "https://tarry.here/",
       "url": "https://tarry.here/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "cp-3ec56",
+      "video_url": "https://www.youtube.com/shorts/-tUHWSLtA_w",
+      "episode_code": "-tUHWSLtA_w",
       "featured_at": "2026-12-21T06:01:45+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://www.morgen.so/mcp",
       "url": "https://www.morgen.so/mcp",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "cp-3ec56",
+      "video_url": "https://www.youtube.com/shorts/-tUHWSLtA_w",
+      "episode_code": "-tUHWSLtA_w",
       "featured_at": "2026-12-21T06:01:45+00:00"
     },
     {
