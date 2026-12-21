@@ -1,6 +1,32 @@
 {
   "tools": [
     {
+      "name": "Tarry",
+      "tagline": "A personal assistant that runs the AI on your own PC",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/tarry",
+      "website_url": "https://tarry.here/",
+      "url": "https://tarry.here/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "cp-3ec56",
+      "featured_at": "2026-12-21T06:01:45+00:00"
+    },
+    {
+      "name": "Morgen MCP",
+      "tagline": "Plan your day by asking Claude or ChatGPT",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/morgen",
+      "website_url": "https://www.morgen.so/mcp",
+      "url": "https://www.morgen.so/mcp",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "cp-3ec56",
+      "featured_at": "2026-12-21T06:01:45+00:00"
+    },
+    {
       "name": "Vocci",
       "tagline": "Turn conversations into tasks for Claude or Codex",
       "category": "Operations & workflow",
@@ -9,8 +35,8 @@
       "website_url": "https://vocci.ai/",
       "url": "https://vocci.ai/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
@@ -22,8 +48,8 @@
       "website_url": "https://github.com/riseandignite/minimail",
       "url": "https://github.com/riseandignite/minimail",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
@@ -35,8 +61,8 @@
       "website_url": "https://mlnews.fyi/",
       "url": "https://mlnews.fyi/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
@@ -48,8 +74,8 @@
       "website_url": "https://getfrostbyte.dev/",
       "url": "https://getfrostbyte.dev/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
@@ -61,8 +87,8 @@
       "website_url": "",
       "url": "https://news.ycombinator.com/item?id=50840628",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
@@ -74,8 +100,8 @@
       "website_url": "https://www.clueso.io/",
       "url": "https://www.clueso.io/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
@@ -87,8 +113,8 @@
       "website_url": "https://whiteboard.build/",
       "url": "https://whiteboard.build/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
@@ -100,8 +126,8 @@
       "website_url": "https://www.myradiq.com/",
       "url": "https://www.myradiq.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ci-700c3",
+      "video_url": "https://www.youtube.com/watch?v=AaKfLzWoUO8",
+      "episode_code": "AaKfLzWoUO8",
       "featured_at": "2026-12-21T05:59:30+00:00"
     },
     {
