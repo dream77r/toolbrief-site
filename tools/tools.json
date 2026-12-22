@@ -1,6 +1,32 @@
 {
   "tools": [
     {
+      "name": "Prohostings",
+      "tagline": "AI co-host for Airbnb and STR hosts, all on WhatsApp",
+      "category": "Customer support",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/prohostings",
+      "website_url": "https://prohostings.com/",
+      "url": "https://prohostings.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ai-b0f1c",
+      "featured_at": "2026-12-22T20:01:45+00:00"
+    },
+    {
+      "name": "SoterAI",
+      "tagline": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/soterai",
+      "website_url": "https://soterai.in/",
+      "url": "https://soterai.in/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ai-b0f1c",
+      "featured_at": "2026-12-22T20:01:45+00:00"
+    },
+    {
       "name": "STACK",
       "tagline": "A email, phone number, cloud computer and wallet for your AI",
       "category": "Operations & workflow",
@@ -9,8 +35,8 @@
       "website_url": "https://getstack.run/",
       "url": "https://getstack.run/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "er-12d3a",
+      "video_url": "https://www.youtube.com/shorts/1rxvsqr8YlI",
+      "episode_code": "1rxvsqr8YlI",
       "featured_at": "2026-12-22T08:01:45+00:00"
     },
     {
@@ -22,8 +48,8 @@
       "website_url": "https://apps.apple.com/us/app/lake-browser/id6833694926?at=1000l6eA",
       "url": "https://apps.apple.com/us/app/lake-browser/id6833694926?at=1000l6eA",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "er-12d3a",
+      "video_url": "https://www.youtube.com/shorts/1rxvsqr8YlI",
+      "episode_code": "1rxvsqr8YlI",
       "featured_at": "2026-12-22T08:01:45+00:00"
     },
     {
@@ -35,8 +61,8 @@
       "website_url": "https://gainflow.ai/",
       "url": "https://gainflow.ai/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "er-12d3a",
+      "video_url": "https://www.youtube.com/shorts/1rxvsqr8YlI",
+      "episode_code": "1rxvsqr8YlI",
       "featured_at": "2026-12-22T08:01:45+00:00"
     },
     {
