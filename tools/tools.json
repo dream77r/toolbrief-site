@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "STACK",
+      "tagline": "A email, phone number, cloud computer and wallet for your AI",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/stack-10",
+      "website_url": "https://getstack.run/",
+      "url": "https://getstack.run/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "er-12d3a",
+      "featured_at": "2026-12-22T08:01:45+00:00"
+    },
+    {
+      "name": "Lake Browser",
+      "tagline": "Private iPhone browser where your data + AI stays on device",
+      "category": "Sales & marketing",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/lake-browser",
+      "website_url": "https://apps.apple.com/us/app/lake-browser/id6833694926?at=1000l6eA",
+      "url": "https://apps.apple.com/us/app/lake-browser/id6833694926?at=1000l6eA",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "er-12d3a",
+      "featured_at": "2026-12-22T08:01:45+00:00"
+    },
+    {
+      "name": "Gainflow",
+      "tagline": "Any web page, as data for your AI agent.",
+      "category": "Data & research",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/gainflow-2",
+      "website_url": "https://gainflow.ai/",
+      "url": "https://gainflow.ai/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "er-12d3a",
+      "featured_at": "2026-12-22T08:01:45+00:00"
+    },
+    {
       "name": "Gemini Helium",
       "tagline": "Faster AI for everyday tasks and parallel agents",
       "category": "Operations & workflow",
@@ -9,8 +48,8 @@
       "website_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ep-58682",
+      "video_url": "https://www.youtube.com/shorts/Tn-CI87xAp4",
+      "episode_code": "Tn-CI87xAp4",
       "featured_at": "2026-12-21T18:01:45+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://screpy.com/feature/seo-mcp/",
       "url": "https://screpy.com/feature/seo-mcp/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ep-58682",
+      "video_url": "https://www.youtube.com/shorts/Tn-CI87xAp4",
+      "episode_code": "Tn-CI87xAp4",
       "featured_at": "2026-12-21T18:01:45+00:00"
     },
     {
@@ -35,8 +74,8 @@
       "website_url": "https://openwaka.com/",
       "url": "https://openwaka.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ep-58682",
+      "video_url": "https://www.youtube.com/shorts/Tn-CI87xAp4",
+      "episode_code": "Tn-CI87xAp4",
       "featured_at": "2026-12-21T18:01:45+00:00"
     },
     {
