@@ -1,6 +1,32 @@
 {
   "tools": [
     {
+      "name": "edie",
+      "tagline": "Agentic video editor. Edit videos by just describing.",
+      "category": "Sales & marketing",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/edie",
+      "website_url": "https://edie.video/",
+      "url": "https://edie.video/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "rc-8a214",
+      "featured_at": "2026-12-23T20:01:45+00:00"
+    },
+    {
+      "name": "Perplexity Search API",
+      "tagline": "Fast web search for AI agents, rebuilt on 100B+ documents",
+      "category": "Data & research",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/perplexity-ai",
+      "website_url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
+      "url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "rc-8a214",
+      "featured_at": "2026-12-23T20:01:45+00:00"
+    },
+    {
       "name": "Things MCP",
       "tagline": "Let your AI assistant organize your to-dos in Things",
       "category": "Operations & workflow",
@@ -9,8 +35,8 @@
       "website_url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
       "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "cp-66a21",
+      "video_url": "https://www.youtube.com/shorts/wUayvfIm1es",
+      "episode_code": "wUayvfIm1es",
       "featured_at": "2026-12-23T08:01:45+00:00"
     },
     {
@@ -22,8 +48,8 @@
       "website_url": "https://axiom.co/platform/mcp?dub_id=L1UWRZi4tBFhpplX",
       "url": "https://axiom.co/platform/mcp?dub_id=L1UWRZi4tBFhpplX",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "cp-66a21",
+      "video_url": "https://www.youtube.com/shorts/wUayvfIm1es",
+      "episode_code": "wUayvfIm1es",
       "featured_at": "2026-12-23T08:01:45+00:00"
     },
     {
