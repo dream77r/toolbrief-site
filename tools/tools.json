@@ -1,6 +1,32 @@
 {
   "tools": [
     {
+      "name": "Things MCP",
+      "tagline": "Let your AI assistant organize your to-dos in Things",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/things",
+      "website_url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "cp-66a21",
+      "featured_at": "2026-12-23T08:01:45+00:00"
+    },
+    {
+      "name": "Axiom MCP",
+      "tagline": "Agent-native machine data observability",
+      "category": "Data & research",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/axiomhq",
+      "website_url": "https://axiom.co/platform/mcp?dub_id=L1UWRZi4tBFhpplX",
+      "url": "https://axiom.co/platform/mcp?dub_id=L1UWRZi4tBFhpplX",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "cp-66a21",
+      "featured_at": "2026-12-23T08:01:45+00:00"
+    },
+    {
       "name": "Prohostings",
       "tagline": "AI co-host for Airbnb and STR hosts, all on WhatsApp",
       "category": "Customer support",
@@ -9,8 +35,8 @@
       "website_url": "https://prohostings.com/",
       "url": "https://prohostings.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ai-b0f1c",
+      "video_url": "https://www.youtube.com/shorts/tUV3GPLH7wQ",
+      "episode_code": "tUV3GPLH7wQ",
       "featured_at": "2026-12-22T20:01:45+00:00"
     },
     {
@@ -22,8 +48,8 @@
       "website_url": "https://soterai.in/",
       "url": "https://soterai.in/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ai-b0f1c",
+      "video_url": "https://www.youtube.com/shorts/tUV3GPLH7wQ",
+      "episode_code": "tUV3GPLH7wQ",
       "featured_at": "2026-12-22T20:01:45+00:00"
     },
     {
