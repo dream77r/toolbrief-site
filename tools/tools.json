@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "ChatGPT Dot for Meetings",
+      "tagline": "An AI meeting assistant that acts on your next steps",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/openai",
+      "website_url": "https://chatgpt.com/dots/",
+      "url": "https://chatgpt.com/dots/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "en-6e835",
+      "featured_at": "2026-12-25T08:01:45+00:00"
+    },
+    {
+      "name": "Airgen",
+      "tagline": "Self-improving AI agent teams in your own cloud",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/airgen",
+      "website_url": "https://airgen.ai/",
+      "url": "https://airgen.ai/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "en-6e835",
+      "featured_at": "2026-12-25T08:01:45+00:00"
+    },
+    {
+      "name": "Hey Mint",
+      "tagline": "Open-source voice assistant that lives in your Mac's notch",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/hey-mint",
+      "website_url": "https://hey-mint.pages.dev/",
+      "url": "https://hey-mint.pages.dev/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "en-6e835",
+      "featured_at": "2026-12-25T08:01:45+00:00"
+    },
+    {
       "name": "edie",
       "tagline": "Agentic video editor. Edit videos by just describing.",
       "category": "Sales & marketing",
@@ -9,8 +48,8 @@
       "website_url": "https://edie.video/",
       "url": "https://edie.video/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "rc-8a214",
+      "video_url": "https://www.youtube.com/shorts/ZkqcNGwIARA",
+      "episode_code": "ZkqcNGwIARA",
       "featured_at": "2026-12-23T20:01:45+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
       "url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "rc-8a214",
+      "video_url": "https://www.youtube.com/shorts/ZkqcNGwIARA",
+      "episode_code": "ZkqcNGwIARA",
       "featured_at": "2026-12-23T20:01:45+00:00"
     },
     {
