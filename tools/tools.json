@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "Airlock",
+      "tagline": "let AI agents query production databases without a password",
+      "category": "Data & research",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51019226",
+      "website_url": "https://dbshifts.com/demo",
+      "url": "https://dbshifts.com/demo",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "en-e9872",
+      "featured_at": "2026-12-26T13:11:13+00:00"
+    },
+    {
+      "name": "Google Flow Agent",
+      "tagline": "Make a 60-second video with voice and music in one chat",
+      "category": "Sales & marketing",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/google-flow",
+      "website_url": "https://flow.google.com/",
+      "url": "https://flow.google.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "en-e9872",
+      "featured_at": "2026-12-26T13:11:13+00:00"
+    },
+    {
+      "name": "Terno",
+      "tagline": "a local email client for Mac, Windows and Linux",
+      "category": "Operations & workflow",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50910180",
+      "website_url": "https://terno.app/",
+      "url": "https://terno.app/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "en-e9872",
+      "featured_at": "2026-12-26T13:11:13+00:00"
+    },
+    {
       "name": "ChatGPT Dot for Meetings",
       "tagline": "An AI meeting assistant that acts on your next steps",
       "category": "Operations & workflow",
@@ -9,8 +48,8 @@
       "website_url": "https://chatgpt.com/dots/",
       "url": "https://chatgpt.com/dots/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "en-6e835",
+      "video_url": "https://www.youtube.com/shorts/zWA7liZnVdQ",
+      "episode_code": "zWA7liZnVdQ",
       "featured_at": "2026-12-25T08:01:45+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://airgen.ai/",
       "url": "https://airgen.ai/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "en-6e835",
+      "video_url": "https://www.youtube.com/shorts/zWA7liZnVdQ",
+      "episode_code": "zWA7liZnVdQ",
       "featured_at": "2026-12-25T08:01:45+00:00"
     },
     {
@@ -35,8 +74,8 @@
       "website_url": "https://hey-mint.pages.dev/",
       "url": "https://hey-mint.pages.dev/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "en-6e835",
+      "video_url": "https://www.youtube.com/shorts/zWA7liZnVdQ",
+      "episode_code": "zWA7liZnVdQ",
       "featured_at": "2026-12-25T08:01:45+00:00"
     },
     {
