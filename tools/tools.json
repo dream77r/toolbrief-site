@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "Colleo",
+      "tagline": "run a full AI team on your Mac that uses your real apps",
+      "category": "Operations & workflow",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51018984",
+      "website_url": "https://colleo.ideastone.tech/",
+      "url": "https://colleo.ideastone.tech/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "te-164fb",
+      "featured_at": "2026-12-27T13:11:13+00:00"
+    },
+    {
+      "name": "Rendermate",
+      "tagline": "Headless cloud video editing and rendering for agents",
+      "category": "Sales & marketing",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50919870",
+      "website_url": "https://rendermate.com/",
+      "url": "https://rendermate.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "te-164fb",
+      "featured_at": "2026-12-27T13:11:13+00:00"
+    },
+    {
+      "name": "Canva Dream Lab",
+      "tagline": "Canva's rebuilt AI studio for image, video and audio",
+      "category": "Sales & marketing",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/canva",
+      "website_url": "https://www.canva.com/features/dream-lab/",
+      "url": "https://www.canva.com/features/dream-lab/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "te-164fb",
+      "featured_at": "2026-12-27T13:11:13+00:00"
+    },
+    {
       "name": "Airlock",
       "tagline": "let AI agents query production databases without a password",
       "category": "Data & research",
@@ -9,8 +48,8 @@
       "website_url": "https://dbshifts.com/demo",
       "url": "https://dbshifts.com/demo",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "en-e9872",
+      "video_url": "https://www.youtube.com/shorts/7dF6yem6tdA",
+      "episode_code": "7dF6yem6tdA",
       "featured_at": "2026-12-26T13:11:13+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://flow.google.com/",
       "url": "https://flow.google.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "en-e9872",
+      "video_url": "https://www.youtube.com/shorts/7dF6yem6tdA",
+      "episode_code": "7dF6yem6tdA",
       "featured_at": "2026-12-26T13:11:13+00:00"
     },
     {
@@ -35,8 +74,8 @@
       "website_url": "https://terno.app/",
       "url": "https://terno.app/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "en-e9872",
+      "video_url": "https://www.youtube.com/shorts/7dF6yem6tdA",
+      "episode_code": "7dF6yem6tdA",
       "featured_at": "2026-12-26T13:11:13+00:00"
     },
     {
