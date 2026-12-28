@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "2026 AI Wrapped",
+      "tagline": "An interactive calendar of the year in AI",
+      "category": "Operations & workflow",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51076544",
+      "website_url": "https://wrapped2026.artfish.ai/",
+      "url": "https://wrapped2026.artfish.ai/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ro-99d89",
+      "featured_at": "2026-12-28T13:11:13+00:00"
+    },
+    {
+      "name": "Claude Cross-Project Messaging",
+      "tagline": "Let your Claude projects talk to each other",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/claude",
+      "website_url": "https://claude.com/changelog/projects-can-message-each-other",
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ro-99d89",
+      "featured_at": "2026-12-28T13:11:13+00:00"
+    },
+    {
+      "name": "World Model for Agentic Commerce",
+      "tagline": "Stress-test your store checkout with AI agents before launch",
+      "category": "Sales & marketing",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/gordon-world-model",
+      "website_url": "https://withgordon.ai/models",
+      "url": "https://withgordon.ai/models",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "ro-99d89",
+      "featured_at": "2026-12-28T13:11:13+00:00"
+    },
+    {
       "name": "Colleo",
       "tagline": "run a full AI team on your Mac that uses your real apps",
       "category": "Operations & workflow",
@@ -9,8 +48,8 @@
       "website_url": "https://colleo.ideastone.tech/",
       "url": "https://colleo.ideastone.tech/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "te-164fb",
+      "video_url": "https://www.youtube.com/shorts/nBIuYBOsEsc",
+      "episode_code": "nBIuYBOsEsc",
       "featured_at": "2026-12-27T13:11:13+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://rendermate.com/",
       "url": "https://rendermate.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "te-164fb",
+      "video_url": "https://www.youtube.com/shorts/nBIuYBOsEsc",
+      "episode_code": "nBIuYBOsEsc",
       "featured_at": "2026-12-27T13:11:13+00:00"
     },
     {
@@ -35,8 +74,8 @@
       "website_url": "https://www.canva.com/features/dream-lab/",
       "url": "https://www.canva.com/features/dream-lab/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "te-164fb",
+      "video_url": "https://www.youtube.com/shorts/nBIuYBOsEsc",
+      "episode_code": "nBIuYBOsEsc",
       "featured_at": "2026-12-27T13:11:13+00:00"
     },
     {
