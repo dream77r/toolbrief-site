@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "NVIDIA Open Computer Agent (NOCA)",
+      "tagline": "Open-source AI agent for secure computer automation",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/nvidia",
+      "website_url": "https://docs.nvidia.com/noca/docs/overview",
+      "url": "https://docs.nvidia.com/noca/docs/overview",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "in-abfd5",
+      "featured_at": "2026-12-29T13:56:13+00:00"
+    },
+    {
+      "name": "Sin",
+      "tagline": "Agentic music editor with musical theory support features",
+      "category": "Customer support",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51028034",
+      "website_url": "https://sin-music.netlify.app/",
+      "url": "https://sin-music.netlify.app/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "in-abfd5",
+      "featured_at": "2026-12-29T13:56:13+00:00"
+    },
+    {
+      "name": "Open AI video pricing index",
+      "tagline": "3,974 live rates across 100 platforms",
+      "category": "Data & research",
+      "source": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50907811",
+      "website_url": "https://aivideowatch.com/",
+      "url": "https://aivideowatch.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "in-abfd5",
+      "featured_at": "2026-12-29T13:56:13+00:00"
+    },
+    {
       "name": "2026 AI Wrapped",
       "tagline": "An interactive calendar of the year in AI",
       "category": "Operations & workflow",
@@ -9,8 +48,8 @@
       "website_url": "https://wrapped2026.artfish.ai/",
       "url": "https://wrapped2026.artfish.ai/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ro-99d89",
+      "video_url": "https://www.youtube.com/shorts/kxGLA3svCjo",
+      "episode_code": "kxGLA3svCjo",
       "featured_at": "2026-12-28T13:11:13+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://claude.com/changelog/projects-can-message-each-other",
       "url": "https://claude.com/changelog/projects-can-message-each-other",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ro-99d89",
+      "video_url": "https://www.youtube.com/shorts/kxGLA3svCjo",
+      "episode_code": "kxGLA3svCjo",
       "featured_at": "2026-12-28T13:11:13+00:00"
     },
     {
@@ -35,8 +74,8 @@
       "website_url": "https://withgordon.ai/models",
       "url": "https://withgordon.ai/models",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "ro-99d89",
+      "video_url": "https://www.youtube.com/shorts/kxGLA3svCjo",
+      "episode_code": "kxGLA3svCjo",
       "featured_at": "2026-12-28T13:11:13+00:00"
     },
     {
