@@ -1,6 +1,45 @@
 {
   "tools": [
     {
+      "name": "GitHub Copilot Automations for JetBrains",
+      "tagline": "Schedule recurring AI coding tasks in JetBrains IDEs",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/github-copilot",
+      "website_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "lf-07c5d",
+      "featured_at": "2026-12-30T13:56:13+00:00"
+    },
+    {
+      "name": "YapShelf",
+      "tagline": "Turn the AI chats you already have into a second brain",
+      "category": "Customer support",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/yapshelf",
+      "website_url": "https://yapshelf.pranaybathini.com/",
+      "url": "https://yapshelf.pranaybathini.com/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "lf-07c5d",
+      "featured_at": "2026-12-30T13:56:13+00:00"
+    },
+    {
+      "name": "Ideogram Canvas",
+      "tagline": "Build reusable AI workflows for image, video and 3D",
+      "category": "Operations & workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/ideogram",
+      "website_url": "https://ideogram.ai/tools/canvas/",
+      "url": "https://ideogram.ai/tools/canvas/",
+      "is_partner": false,
+      "video_url": "",
+      "episode_code": "lf-07c5d",
+      "featured_at": "2026-12-30T13:56:13+00:00"
+    },
+    {
       "name": "NVIDIA Open Computer Agent (NOCA)",
       "tagline": "Open-source AI agent for secure computer automation",
       "category": "Operations & workflow",
@@ -9,8 +48,8 @@
       "website_url": "https://docs.nvidia.com/noca/docs/overview",
       "url": "https://docs.nvidia.com/noca/docs/overview",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "in-abfd5",
+      "video_url": "https://www.youtube.com/shorts/BqqCmIVeHkg",
+      "episode_code": "BqqCmIVeHkg",
       "featured_at": "2026-12-29T13:56:13+00:00"
     },
     {
@@ -22,8 +61,8 @@
       "website_url": "https://sin-music.netlify.app/",
       "url": "https://sin-music.netlify.app/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "in-abfd5",
+      "video_url": "https://www.youtube.com/shorts/BqqCmIVeHkg",
+      "episode_code": "BqqCmIVeHkg",
       "featured_at": "2026-12-29T13:56:13+00:00"
     },
     {
@@ -35,8 +74,8 @@
       "website_url": "https://aivideowatch.com/",
       "url": "https://aivideowatch.com/",
       "is_partner": false,
-      "video_url": "",
-      "episode_code": "in-abfd5",
+      "video_url": "https://www.youtube.com/shorts/BqqCmIVeHkg",
+      "episode_code": "BqqCmIVeHkg",
       "featured_at": "2026-12-29T13:56:13+00:00"
     },
     {
